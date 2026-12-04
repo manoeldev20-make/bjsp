@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bénin Jardin Services &amp; Prestations (BJSP) — Espaces verts &amp; Nettoyage au Bénin</title>
+  <meta name="description" content="BJSP : entretien d'espaces verts, création de jardins, nettoyage de bureaux et d'espaces publics, démoustication à Abomey-Calavi, Cotonou et partout au Bénin.">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'primary': '#1F5C1A', 'on-primary': '#FFFFFF',
+          'vert-foret': '#1F5C1A', 'on-vert-foret': '#FFFFFF',
+          'vert-feuille': '#6BAF3A', 'on-vert-feuille': '#0B2000',
+          'vert-tendre': '#A8D86E', 'on-vert-tendre': '#131E13',
+          'fond-pale': '#EEF6E6',
+          'surface': '#FFFFFF', 'on-surface': '#1E2A1E',
+          'on-surface-variant': '#3D4A3C',
+          'surface-dark': '#0F290D', 'on-surface-dark': '#EEF6E6',
+          'outline-variant': '#D8E7D4',
+          'whatsapp': '#1E7E34', 'on-whatsapp': '#FFFFFF',
+          'star': '#D97706',
+        },
+        borderRadius: { 'sm': '8px', 'DEFAULT': '12px', 'md': '16px', 'lg': '20px', 'xl': '24px', 'full': '9999px' },
+        spacing: {
+          'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px',
+          'section-sm': '56px', 'section-lg': '88px',
+        },
+        fontFamily: {
+          'display': ['"Plus Jakarta Sans"', 'sans-serif'], 'headline': ['"Plus Jakarta Sans"', 'sans-serif'], 'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+          'body': ['"DM Sans"', 'sans-serif'], 'label': ['"DM Sans"', 'sans-serif'],
+        },
+        fontSize: {
+          'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '800' }],
+          'display-md': ['42px', { lineHeight: '50px', letterSpacing: '-0.4px', fontWeight: '800' }],
+          'display-sm': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+          'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+          'headline-sm': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+          'headline-md': ['28px', { lineHeight: '36px', fontWeight: '700' }],
+          'title-lg': ['20px', { lineHeight: '28px', fontWeight: '700' }],
+          'title-md': ['18px', { lineHeight: '26px', fontWeight: '600' }],
+          'body-lg': ['18px', { lineHeight: '28px' }],
+          'body-md': ['16px', { lineHeight: '24px' }],
+          'body-sm': ['14px', { lineHeight: '20px' }],
+          'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+          'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+          'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        },
+      },
+    },
+  };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display:inline-block; width:1em; height:1em; line-height:1 !important; overflow:hidden; white-space:nowrap; vertical-align:middle; font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 24; }
+    .shadow-soft { box-shadow: 0 10px 30px -10px rgba(31,92,26,.12); }
+    .shadow-lift { box-shadow: 0 18px 40px -14px rgba(31,92,26,.28); }
+    .hero-scrim { background: linear-gradient(90deg, rgba(15,41,13,.92) 0%, rgba(15,41,13,.75) 55%, rgba(15,41,13,.25) 100%); }
+    @media (max-width: 767px) { .hero-scrim { background: linear-gradient(180deg, rgba(15,41,13,.70) 0%, rgba(15,41,13,.88) 100%); } }
+
+    /* Seule animation conservée : fondu léger à l'apparition des sections */
+    .js .reveal { opacity:0; transition:opacity .6s ease; }
+    .js .reveal.is-visible { opacity:1; }
+
+    /* Menu mobile */
+    #mobile-menu { display:none; }
+    #mobile-menu.is-open { display:block; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation:none !important; transition:none !important; }
+      .js .reveal { opacity:1 !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- 1. Barre de navigation -->
+  <header id="site-header" class="sticky top-0 z-40 bg-surface/95 backdrop-blur border-b border-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-5 md:px-gutter-lg h-16 md:h-20 flex items-center justify-between gap-gutter-md">
+      <a href="#accueil" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="data:image/webp;base64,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" alt="Logo Bénin Jardin Services &amp; Prestations" class="h-11 md:h-12 w-auto object-contain">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-vert-foret leading-none">BJSP</span>
+          <span class="font-body text-label-sm text-on-surface-variant hidden sm:block">Bénin Jardin Services</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="#accueil" class="font-label text-label-lg text-vert-foret hover:text-vert-feuille transition-colors">Accueil</a>
+        <a href="#services" class="font-label text-label-lg text-on-surface hover:text-vert-feuille transition-colors">Services</a>
+        <a href="#apropos" class="font-label text-label-lg text-on-surface hover:text-vert-feuille transition-colors">À propos</a>
+        <a href="#realisations" class="font-label text-label-lg text-on-surface hover:text-vert-feuille transition-colors">Réalisations</a>
+        <a href="#contact" class="font-label text-label-lg text-on-surface hover:text-vert-feuille transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md shrink-0">
+        <a href="tel:+22954697349" class="hidden xl:inline-flex items-center gap-gutter-xs font-label text-label-lg text-vert-foret hover:text-vert-feuille transition-colors tabular-nums">
+          <span class="material-symbols-outlined text-title-md text-vert-feuille" aria-hidden="true">call</span>
+          +229 54 69 73 49
+        </a>
+        <a href="#devis" class="hidden sm:inline-flex items-center justify-center px-5 md:px-6 py-2.5 md:py-3 rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-vert-feuille hover:text-on-vert-feuille transition-colors shadow-sm">
+          Demander un devis
+        </a>
+        <button id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Ouvrir le menu"
+          class="lg:hidden w-11 h-11 rounded-full border border-outline-variant text-vert-foret flex items-center justify-center hover:bg-fond-pale transition-colors">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div id="mobile-menu" class="lg:hidden border-t border-outline-variant bg-surface">
+      <nav aria-label="Navigation mobile" class="px-5 py-gutter-md flex flex-col">
+        <a href="#accueil" class="py-3 font-label text-label-lg text-vert-foret border-b border-outline-variant">Accueil</a>
+        <a href="#services" class="py-3 font-label text-label-lg border-b border-outline-variant">Services</a>
+        <a href="#apropos" class="py-3 font-label text-label-lg border-b border-outline-variant">À propos</a>
+        <a href="#realisations" class="py-3 font-label text-label-lg border-b border-outline-variant">Réalisations</a>
+        <a href="#contact" class="py-3 font-label text-label-lg">Contact</a>
+        <div class="flex flex-col sm:flex-row gap-gutter-sm pt-gutter-md">
+          <a href="#devis" class="flex-1 inline-flex items-center justify-center px-6 py-3 rounded-full bg-primary text-on-primary font-label text-label-lg">Demander un devis</a>
+          <a href="tel:+22954697349" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-6 py-3 rounded-full border-2 border-primary text-primary font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">call</span> +229 54 69 73 49
+          </a>
+          <a href="https://wa.me/22954697349" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-6 py-3 rounded-full bg-whatsapp text-white font-label text-label-lg">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 2. Hero -->
+    <section id="accueil" class="relative overflow-hidden bg-surface-dark min-h-[560px] md:min-h-[640px] flex items-center">
+      <img src="images/hero.webp"
+           alt="Maison moderne entourée d'un jardin tropical soigné" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high">
+      <div class="hero-scrim absolute inset-0" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-[1240px] w-full mx-auto px-5 md:px-gutter-lg py-section-sm md:py-section-lg flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-lg">
+          <h1 class="font-display text-display-sm md:text-display-md lg:text-display-lg text-white text-balance">
+            Des espaces verts beaux et entretenus, toute l'année
+          </h1>
+          <p class="font-body text-body-md md:text-body-lg text-on-surface-dark max-w-prose">
+            Entretien de jardins, création paysagère, nettoyage de bureaux et d'espaces publics au Bénin.
+          </p>
+          <div class="flex flex-col sm:flex-row sm:flex-wrap gap-gutter-md pt-gutter-xs">
+            <a href="#devis" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded-full bg-vert-feuille text-on-vert-feuille font-label text-label-lg hover:bg-vert-tendre transition-colors shadow-soft">
+              Demander un devis gratuit
+            </a>
+            <a href="tel:+22954697349" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded-full border-2 border-white text-white bg-white/5 font-label text-label-lg hover:bg-white hover:text-vert-foret transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span> Nous appeler
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm md:gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-white text-vert-foret font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-title-md text-vert-feuille" aria-hidden="true">verified</span> Professionnalisme
+          </span>
+          <span class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-white text-vert-foret font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-title-md text-vert-feuille" aria-hidden="true">workspace_premium</span> Qualité
+          </span>
+          <span class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-white text-vert-foret font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-title-md text-vert-feuille" aria-hidden="true">location_on</span> Proximité
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Barre de confiance -->
+    <!-- À CONFIRMER AVEC LE CLIENT : le chiffre « +100 » est un exemple -->
+    <section aria-label="Chiffres clés et garanties" class="bg-fond-pale border-b border-outline-variant py-gutter-xl">
+      <div class="max-w-[1240px] mx-auto px-5 md:px-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg">
+        <div class="reveal flex items-center gap-gutter-md bg-surface rounded-md p-gutter-md border border-outline-variant shadow-soft">
+          <div class="w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">park</span></div>
+          <div><p class="font-headline text-title-lg text-vert-foret tabular-nums">+100</p><p class="font-body text-body-sm text-on-surface-variant">Jardins entretenus</p></div>
+        </div>
+        <div class="reveal flex items-center gap-gutter-md bg-surface rounded-md p-gutter-md border border-outline-variant shadow-soft">
+          <div class="w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">gavel</span></div>
+          <div><p class="font-headline text-title-md text-vert-foret">Enregistrée RCCM</p><p class="font-body text-body-sm text-on-surface-variant">Entreprise formelle</p></div>
+        </div>
+        <div class="reveal flex items-center gap-gutter-md bg-surface rounded-md p-gutter-md border border-outline-variant shadow-soft">
+          <div class="w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">bolt</span></div>
+          <div><p class="font-headline text-title-md text-vert-foret">Intervention rapide</p><p class="font-body text-body-sm text-on-surface-variant">Calavi &amp; Cotonou</p></div>
+        </div>
+        <div class="reveal flex items-center gap-gutter-md bg-surface rounded-md p-gutter-md border border-outline-variant shadow-soft">
+          <div class="w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">groups</span></div>
+          <div><p class="font-headline text-title-md text-vert-foret">Équipe formée</p><p class="font-body text-body-sm text-on-surface-variant">Agents équipés</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Nos services -->
+    <section id="services" class="relative bg-surface py-section-sm md:py-section-lg overflow-hidden">
+      <div class="relative max-w-[1240px] mx-auto px-5 md:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="reveal text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md uppercase tracking-wider text-vert-feuille">Ce que nous faisons</span>
+          <h2 class="font-headline text-headline-sm md:text-headline-lg text-vert-foret text-balance">Nos services</h2>
+          <p class="font-body text-body-md md:text-body-lg text-on-surface-variant">Des prestations complètes pour vos jardins, résidences, bureaux et espaces publics, avec démoustication sur demande.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+
+          <!-- Carte 1 -->
+          <article class="reveal bg-surface rounded-lg border border-outline-variant shadow-soft overflow-hidden flex flex-col hover:border-vert-feuille">
+            <div class="relative h-52 overflow-hidden">
+              <img src="images/service-entretien.webp" alt="Jardinier tondant une pelouse" loading="lazy" class="w-full h-full object-cover">
+              <div class="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center border border-outline-variant shadow-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">grass</span></div>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+              <h3 class="font-title text-title-lg text-vert-foret">Entretien des espaces verts</h3>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Tonte de gazon</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Taille de haies</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Arrosage et désherbage</li>
+              </ul>
+              <a href="#devis" class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-vert-feuille transition-colors">En savoir plus</a>
+            </div>
+          </article>
+
+          <!-- Carte 2 -->
+          <article class="reveal bg-surface rounded-lg border border-outline-variant shadow-soft overflow-hidden flex flex-col hover:border-vert-feuille">
+            <div class="relative h-52 overflow-hidden">
+              <img src="images/service-creation.webp" alt="Mains plantant un jeune plant dans la terre" loading="lazy" class="w-full h-full object-cover">
+              <div class="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center border border-outline-variant shadow-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_florist</span></div>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+              <h3 class="font-title text-title-lg text-vert-foret">Création de jardin</h3>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Conception paysagère</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Plantation et engazonnement</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Fleurs et plantes tropicales</li>
+              </ul>
+              <a href="#devis" class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-vert-feuille transition-colors">En savoir plus</a>
+            </div>
+          </article>
+
+          <!-- Carte 3 -->
+          <article class="reveal bg-surface rounded-lg border border-outline-variant shadow-soft overflow-hidden flex flex-col hover:border-vert-feuille">
+            <div class="relative h-52 overflow-hidden">
+              <img src="images/service-amenagement.webp" alt="Allée bordée de plantes tropicales" loading="lazy" class="w-full h-full object-cover">
+              <div class="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center border border-outline-variant shadow-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">deck</span></div>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+              <h3 class="font-title text-title-lg text-vert-foret">Aménagement de maison</h3>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Décoration extérieure</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Création d'allées</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Pots et plantes d'ornement</li>
+              </ul>
+              <a href="#devis" class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-vert-feuille transition-colors">En savoir plus</a>
+            </div>
+          </article>
+
+          <!-- Carte 4 -->
+          <article class="reveal bg-surface rounded-lg border border-outline-variant shadow-soft overflow-hidden flex flex-col hover:border-vert-feuille">
+            <div class="relative h-52 overflow-hidden">
+              <img src="images/service-bureaux.webp" alt="Agente d'entretien balayant le parvis d'un immeuble de bureaux" loading="lazy" class="w-full h-full object-cover">
+              <div class="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center border border-outline-variant shadow-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">cleaning_services</span></div>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+              <h3 class="font-title text-title-lg text-vert-foret">Entretien des locaux et bureaux</h3>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Nettoyage des cours</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Entretien de bureaux</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Nettoyage complet de maisons</li>
+              </ul>
+              <a href="#devis" class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-vert-feuille transition-colors">En savoir plus</a>
+            </div>
+          </article>
+
+          <!-- Carte 5 -->
+          <article class="reveal bg-surface rounded-lg border border-outline-variant shadow-soft overflow-hidden flex flex-col hover:border-vert-feuille">
+            <div class="relative h-52 overflow-hidden">
+              <img src="images/service-espaces-publics.webp" alt="Agente balayant une allée de parc bordée de bancs" loading="lazy" class="w-full h-full object-cover">
+              <div class="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center border border-outline-variant shadow-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">public</span></div>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+              <h3 class="font-title text-title-lg text-vert-foret">Nettoyage des espaces publics</h3>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Parcs et jardins collectifs</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Voies et abords urbains</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Places publiques</li>
+              </ul>
+              <a href="#devis" class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-vert-feuille transition-colors">En savoir plus</a>
+            </div>
+          </article>
+
+          <!-- Carte 6 -->
+          <article class="reveal bg-surface rounded-lg border border-outline-variant shadow-soft overflow-hidden flex flex-col hover:border-vert-feuille">
+            <div class="relative h-52 overflow-hidden">
+              <img src="images/service-demoustication.webp" alt="Technicien en tenue de protection pulvérisant un traitement anti-moustiques dans un jardin" loading="lazy" class="w-full h-full object-cover">
+              <div class="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center border border-outline-variant shadow-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">pest_control</span></div>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+              <h3 class="font-title text-title-lg text-vert-foret">Démoustication</h3>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Traitement des jardins</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Désinsectisation sécurisée</li>
+                <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-vert-feuille" aria-hidden="true">check_circle</span>Prévention durable</li>
+              </ul>
+              <a href="#devis" class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-vert-feuille transition-colors">En savoir plus</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Pourquoi choisir BJSP -->
+    <section id="apropos" class="bg-fond-pale py-section-sm md:py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-5 md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="reveal lg:col-span-6">
+          <div class="rounded-lg overflow-hidden shadow-soft border border-outline-variant">
+            <img src="https://images.unsplash.com/photo-1779636489740-6077a4198be6?auto=format&fit=crop&w=1000&q=75" alt="Deux agents tondant et taillant une pelouse résidentielle" loading="lazy" class="w-full h-72 sm:h-96 lg:h-[520px] object-cover">
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="reveal flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase tracking-wider text-vert-feuille">À propos</span>
+            <h2 class="font-headline text-headline-sm md:text-headline-lg text-vert-foret text-balance">Pourquoi choisir BJSP ?</h2>
+            <p class="font-body text-body-md md:text-body-lg text-on-surface-variant">Basés à Bazounkpa (Abomey-Calavi), nous mettons notre savoir-faire et notre rigueur au service de vos extérieurs et de vos locaux.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <article class="reveal bg-surface rounded-lg p-gutter-lg border border-outline-variant shadow-soft flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">engineering</span></div>
+              <h3 class="font-title text-title-md text-vert-foret">Équipe expérimentée</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Des agents formés à l'entretien des plantes tropicales et à l'hygiène des locaux.</p>
+            </article>
+            <article class="reveal bg-surface rounded-lg p-gutter-lg border border-outline-variant shadow-soft flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">handyman</span></div>
+              <h3 class="font-title text-title-md text-vert-foret">Matériel professionnel</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Tondeuses, taille-haies et équipements adaptés pour un rendu net.</p>
+            </article>
+            <article class="reveal bg-surface rounded-lg p-gutter-lg border border-outline-variant shadow-soft flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">payments</span></div>
+              <h3 class="font-title text-title-md text-vert-foret">Tarifs adaptés</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Des formules ponctuelles ou mensuelles claires selon votre surface.</p>
+            </article>
+            <article class="reveal bg-surface rounded-lg p-gutter-lg border border-outline-variant shadow-soft flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-fond-pale text-vert-feuille flex items-center justify-center"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">near_me</span></div>
+              <h3 class="font-title text-title-md text-vert-foret">Proximité et réactivité</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Déplacement rapide à Abomey-Calavi, Cotonou et environs.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Comment ça marche -->
+    <section class="bg-surface py-section-sm md:py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-5 md:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="reveal text-center max-w-xl mx-auto flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-sm md:text-headline-lg text-vert-foret">Comment ça marche</h2>
+          <p class="font-body text-body-md md:text-body-lg text-on-surface-variant">Trois étapes simples pour transformer et entretenir votre espace.</p>
+        </div>
+
+        <div class="relative grid grid-cols-1 md:grid-cols-3 gap-gutter-xl md:gap-gutter-lg items-start">
+          <div class="hidden md:block absolute top-8 left-[16%] right-[16%] border-t-2 border-dashed border-vert-feuille" aria-hidden="true"></div>
+          <div class="md:hidden absolute top-8 bottom-8 left-1/2 border-l-2 border-dashed border-vert-feuille -translate-x-1/2" aria-hidden="true"></div>
+
+          <div class="reveal relative z-10 flex flex-col items-center text-center gap-gutter-md bg-surface px-gutter-md py-gutter-sm">
+            <span class="w-16 h-16 rounded-full bg-primary text-white font-headline text-headline-md flex items-center justify-center shadow-soft border-4 border-fond-pale">1</span>
+            <h3 class="font-title text-title-lg text-vert-foret">Vous nous contactez</h3>
+            <p class="font-body text-body-md text-on-surface-variant max-w-xs">Par téléphone, WhatsApp ou formulaire, décrivez votre besoin et votre quartier.</p>
+          </div>
+          <div class="reveal relative z-10 flex flex-col items-center text-center gap-gutter-md bg-surface px-gutter-md py-gutter-sm">
+            <span class="w-16 h-16 rounded-full bg-primary text-white font-headline text-headline-md flex items-center justify-center shadow-soft border-4 border-fond-pale">2</span>
+            <h3 class="font-title text-title-lg text-vert-foret">Visite et devis gratuit</h3>
+            <p class="font-body text-body-md text-on-surface-variant max-w-xs">Un technicien évalue votre terrain ou vos locaux et vous remet un devis détaillé.</p>
+          </div>
+          <div class="reveal relative z-10 flex flex-col items-center text-center gap-gutter-md bg-surface px-gutter-md py-gutter-sm">
+            <span class="w-16 h-16 rounded-full bg-primary text-white font-headline text-headline-md flex items-center justify-center shadow-soft border-4 border-fond-pale">3</span>
+            <h3 class="font-title text-title-lg text-vert-foret">Intervention et suivi</h3>
+            <p class="font-body text-body-md text-on-surface-variant max-w-xs">Nos équipes interviennent avec soin et assurent un suivi régulier toute l'année.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Réalisations -->
+    <!-- À REMPLACER : images d'illustration (Unsplash). Mettre ici les vraies photos des chantiers BJSP. -->
+    <section id="realisations" class="bg-fond-pale py-section-sm md:py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-5 md:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="reveal flex flex-col md:flex-row md:items-end md:justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <h2 class="font-headline text-headline-sm md:text-headline-lg text-vert-foret">Nos réalisations</h2>
+            <p class="font-body text-body-md md:text-body-lg text-on-surface-variant">Un aperçu de nos types d'interventions à Abomey-Calavi, Cotonou et environs.</p>
+          </div>
+          <a href="#devis" class="self-start md:self-auto inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full border-2 border-primary text-primary bg-surface font-label text-label-lg hover:bg-primary hover:text-white transition-colors shrink-0">Voir toutes les réalisations</a>
+        </div>
+
+        <div class="columns-1 sm:columns-2 lg:columns-3 gap-gutter-lg [&>figure]:mb-gutter-lg">
+          <figure class="reveal break-inside-avoid relative rounded-lg overflow-hidden border border-outline-variant shadow-soft">
+            <img src="https://images.unsplash.com/photo-1779636489744-c7243917ace0?auto=format&fit=crop&w=800&q=75" alt="Tonte d'une pelouse envahie" loading="lazy" class="w-full h-56 object-cover">
+            <figcaption class="absolute top-3 left-3 px-3 py-1 rounded-full bg-surface-dark/90 text-on-surface-dark font-label text-label-sm">Remise en état de pelouse</figcaption>
+          </figure>
+          <figure class="reveal break-inside-avoid relative rounded-lg overflow-hidden border border-outline-variant shadow-soft">
+            <img src="https://images.unsplash.com/photo-1777750050186-3a06f1edc000?auto=format&fit=crop&w=800&q=75" alt="Façade de maison agrémentée de plantes" loading="lazy" class="w-full h-80 object-cover">
+            <figcaption class="absolute top-3 left-3 px-3 py-1 rounded-full bg-vert-tendre text-on-vert-tendre font-label text-label-sm">Aménagement d'entrée</figcaption>
+          </figure>
+          <figure class="reveal break-inside-avoid relative rounded-lg overflow-hidden border border-outline-variant shadow-soft">
+            <img src="https://images.unsplash.com/photo-1780419748459-075ce111534a?auto=format&fit=crop&w=800&q=75" alt="Tonte de pelouse devant une maison" loading="lazy" class="w-full h-64 object-cover">
+            <figcaption class="absolute top-3 left-3 px-3 py-1 rounded-full bg-vert-tendre text-on-vert-tendre font-label text-label-sm">Entretien mensuel</figcaption>
+          </figure>
+          <figure class="reveal break-inside-avoid relative rounded-lg overflow-hidden border border-outline-variant shadow-soft">
+            <img src="https://images.unsplash.com/photo-1784039844023-34afb153b083?auto=format&fit=crop&w=800&q=75" alt="Maison avec palmiers et jardin entretenu" loading="lazy" class="w-full h-80 object-cover">
+            <figcaption class="absolute top-3 left-3 px-3 py-1 rounded-full bg-vert-tendre text-on-vert-tendre font-label text-label-sm">Jardin de villa</figcaption>
+          </figure>
+          <figure class="reveal break-inside-avoid relative rounded-lg overflow-hidden border border-outline-variant shadow-soft">
+            <img src="https://images.unsplash.com/photo-1689728318937-17d24bc0a65c?auto=format&fit=crop&w=800&q=75" alt="Finitions de bordures au coupe-bordure" loading="lazy" class="w-full h-56 object-cover">
+            <figcaption class="absolute top-3 left-3 px-3 py-1 rounded-full bg-vert-tendre text-on-vert-tendre font-label text-label-sm">Finitions et bordures</figcaption>
+          </figure>
+          <figure class="reveal break-inside-avoid relative rounded-lg overflow-hidden border border-outline-variant shadow-soft">
+            <img src="https://images.unsplash.com/photo-1750762286053-28632f48e717?auto=format&fit=crop&w=800&q=75" alt="Allée paysagère dans un jardin tropical" loading="lazy" class="w-full h-64 object-cover">
+            <figcaption class="absolute top-3 left-3 px-3 py-1 rounded-full bg-vert-tendre text-on-vert-tendre font-label text-label-sm">Création d'allée</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Témoignages -->
+    <!-- À REMPLACER : témoignages d'exemple générés par la maquette. Mettre de vrais avis clients (avec leur accord) avant la mise en ligne. -->
+    <section class="bg-surface py-section-sm md:py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-5 md:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="reveal text-center max-w-xl mx-auto flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-sm md:text-headline-lg text-vert-foret">Ils nous font confiance</h2>
+          <p class="font-body text-body-md md:text-body-lg text-on-surface-variant">Particuliers et entreprises qui confient leurs espaces à BJSP.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <article class="reveal bg-fond-pale rounded-lg p-gutter-lg border border-outline-variant flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex gap-gutter-xs text-star" aria-label="5 étoiles sur 5">
+                <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-md">« Équipe ponctuelle et très appliquée. Mon jardin était envahi par les herbes et en une journée il est redevenu impeccable. Je recommande pour l'entretien mensuel. »</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant">
+              <p class="font-title text-title-md text-vert-foret">Kodjo Mensah</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Fidjrossè, Cotonou</p>
+            </footer>
+          </article>
+          <article class="reveal bg-fond-pale rounded-lg p-gutter-lg border border-outline-variant flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex gap-gutter-xs text-star" aria-label="5 étoiles sur 5">
+                <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-md">« BJSP s'occupe de la cour et du nettoyage de nos bureaux à Calavi depuis plus d'un an. Travail propre, discret et tarifs très corrects. »</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant">
+              <p class="font-title text-title-md text-vert-foret">Nadine Houngbédji</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Arconville, Abomey-Calavi</p>
+            </footer>
+          </article>
+          <article class="reveal bg-fond-pale rounded-lg p-gutter-lg border border-outline-variant flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex gap-gutter-xs text-star" aria-label="5 étoiles sur 5">
+                <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-md">« Très satisfait de la création de notre allée et des plantes en pot. Le rendu donne beaucoup de fraîcheur à la maison. »</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant">
+              <p class="font-title text-title-md text-vert-foret">Sègbégnon Dossou</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Haie Vive, Cotonou</p>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Appel à l'action -->
+    <section id="devis" class="relative bg-vert-foret text-white py-section-sm md:py-section-lg overflow-hidden">
+      <img src="images/fond-cta.webp" alt="" aria-hidden="true" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-30 pointer-events-none">
+      <div class="absolute inset-0 bg-vert-foret/70 pointer-events-none" aria-hidden="true"></div>
+      <div class="reveal relative z-10 max-w-[1240px] mx-auto px-5 md:px-gutter-lg text-center flex flex-col items-center gap-gutter-lg">
+        <h2 class="font-headline text-headline-sm md:text-headline-lg max-w-2xl text-balance">Votre jardin mérite le meilleur. Parlons de votre projet.</h2>
+        <p class="font-body text-body-md md:text-body-lg text-on-surface-dark max-w-xl">Devis gratuit sous 24h à Abomey-Calavi, Cotonou et partout au Bénin.</p>
+        <div class="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-gutter-md">
+          <a href="tel:+22954697349" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded-full bg-white text-vert-foret font-label text-label-lg hover:bg-vert-tendre transition-colors shadow-soft">
+            <span class="material-symbols-outlined" aria-hidden="true">call</span> Demander un devis
+          </a>
+          <a href="https://wa.me/22954697349" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded-full bg-whatsapp text-white font-label text-label-lg border border-white/30 hover:bg-vert-feuille hover:text-on-vert-feuille transition-colors shadow-soft">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Pied de page -->
+  <footer id="contact" class="bg-surface-dark text-on-surface-dark pt-section-sm md:pt-section-lg pb-28 md:pb-gutter-xl">
+    <div class="max-w-[1240px] mx-auto px-5 md:px-gutter-lg flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+        <div class="sm:col-span-2 lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="bg-white rounded-md p-1.5"><img src="data:image/webp;base64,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" alt="Logo BJSP" class="h-12 w-auto object-contain"></div>
+            <div>
+              <p class="font-headline text-title-lg text-white">BJSP</p>
+              <p class="font-body text-body-sm text-vert-tendre">Bénin Jardin Services &amp; Prestations</p>
+            </div>
+          </div>
+          <p class="font-body text-body-sm max-w-xs">Votre partenaire de confiance pour la création, l'entretien d'espaces verts, le nettoyage et la démoustication au Bénin.</p>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="#contact" aria-label="Facebook BJSP" class="w-10 h-10 rounded-full bg-vert-foret hover:bg-vert-feuille flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V11H8v3h2v7h3v-7h2.3l.7-3H13V9.5c0-.28.22-.5.5-.5z"/></svg>
+            </a>
+            <a href="#contact" aria-label="Instagram BJSP" class="w-10 h-10 rounded-full bg-vert-foret hover:bg-vert-feuille flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="https://wa.me/22954697349" target="_blank" rel="noopener" aria-label="WhatsApp BJSP" class="w-10 h-10 rounded-full bg-vert-foret hover:bg-vert-feuille flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-md text-white">Nos services</h3>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-sm">
+            <li><a href="#services" class="hover:text-vert-tendre transition-colors">Entretien des espaces verts</a></li>
+            <li><a href="#services" class="hover:text-vert-tendre transition-colors">Création de jardin</a></li>
+            <li><a href="#services" class="hover:text-vert-tendre transition-colors">Aménagement de maison</a></li>
+            <li><a href="#services" class="hover:text-vert-tendre transition-colors">Entretien des locaux et bureaux</a></li>
+            <li><a href="#services" class="hover:text-vert-tendre transition-colors">Nettoyage des espaces publics</a></li>
+            <li><a href="#services" class="hover:text-vert-tendre transition-colors">Démoustication</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-md text-white">Coordonnées</h3>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-sm">
+            <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-vert-tendre shrink-0" aria-hidden="true">location_on</span>Bazounkpa, derrière Gazoduc (Abomey-Calavi, Bénin)</li>
+            <li class="flex items-center gap-gutter-sm tabular-nums"><span class="material-symbols-outlined text-title-md text-vert-tendre shrink-0" aria-hidden="true">call</span><span><a href="tel:+22954697349" class="hover:text-vert-tendre">+229 54 69 73 49</a> / <a href="tel:+22945746001" class="hover:text-vert-tendre">45 74 60 01</a></span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-vert-tendre shrink-0" aria-hidden="true">mail</span><a href="mailto:beninjardinserviceprestation@gmail.com" class="hover:text-vert-tendre transition-colors break-all">beninjardinserviceprestation@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg border-t border-vert-foret flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-sm font-body text-body-sm text-center md:text-left">
+        <p>RCCM : RB/ABC/23 A 93121 – IFU : 0202362790646</p>
+        <p>© <span id="year">2026</span> Bénin Jardin Services &amp; Prestations (BJSP). Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a href="https://wa.me/22954697349" target="_blank" rel="noopener" aria-label="Discuter avec BJSP sur WhatsApp"
+     class="fixed bottom-5 right-5 md:bottom-6 md:right-6 z-50 inline-flex items-center gap-gutter-sm w-14 h-14 md:w-auto md:h-auto justify-center md:px-5 md:py-3.5 rounded-full bg-whatsapp text-white font-label hover:bg-primary transition-colors">
+    <svg class="w-7 h-7 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="hidden md:inline text-label-lg">WhatsApp</span>
+  </a>
+
+  <script>
+    // Menu mobile
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => {
+      const open = menu.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open);
+      toggle.querySelector('span').textContent = open ? 'close' : 'menu';
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.querySelector('span').textContent = 'menu';
+    }));
+
+    // Fondu à l'apparition des sections
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.1 });
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
